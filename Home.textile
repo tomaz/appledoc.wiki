@@ -17,7 +17,6 @@ The utility works similar to Matt's doxyclean, but besided handling convertion f
 
 p. The disadvantages:
 * Doesn't write last update time (don't know how to pass this info to the xslt yet).
-* Probably Mac only (oh, is this really a disadvantage??? ;))
-* Requires Leopard.
+* Not as portable as doxyclean, requires Leopard!
 
 fn1. All the credit for the styled output and idea goes to Matt! He was even kind enough to let me use his css and xslt files that do the hard work behind the scenes.
