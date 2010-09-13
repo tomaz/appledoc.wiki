@@ -6,9 +6,9 @@ The utility works similar to Matt's doxyclean, but besided handling convertion f
 * Doxygen automation:
 ** If doxygen configuration file doesn't exist, it is created and properly updated.
 ** Doxygen utility is invoked to generate the output xml files.
-* Convertion to clean xml and xhtml:
+* Convertion to clean xml and xhtml[1]:
 ** Doxygen output xml files are converted to cleaner version.
-** Member links are fixed.
+** Member links are fixed, including obj-c links which are ignored by doxygen.
 ** Apple style xhtml documentation is created.
 * Documentation set automation:
 ** If docset info plist doesn't exist, it is created and properly updated.
@@ -17,6 +17,7 @@ The utility works similar to Matt's doxyclean, but besided handling convertion f
 
 p. The disadvantages:
 * Doesn't write last update time (don't know how to pass this info to the xslt yet).
+* 
 * Requires Leopard.
 
-All the credit for the styled output and idea goes to Matt! He was even kind enough to let me use his css and xslt files that do the hard work behind the scenes.
+fn1. All the credit for the styled output and idea goes to Matt! He was even kind enough to let me use his css and xslt files that do the hard work behind the scenes.
