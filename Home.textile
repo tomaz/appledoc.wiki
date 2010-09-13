@@ -2,16 +2,17 @@ Welcome to the objcdoc wiki!
 
 This utility takes doxygen XML output and converts it to Apple like source code documentation. It was inspired by "Matt Ball's doxyclean":http://github.com/mattball/doxyclean Pyhton script, but was completely re-written as a Foundation tool.
 
-These are the main advantages:
-* Creates Doxygen configuration file if needed.
-* Runs the doxygen tool.
-* Converts doxygen output to Apple like documentation.
-* Preserves member and inter-file links.
-* Creates and installs fully indexed documentation set.
-* Simple debugging.
+The utility works similar to Matt's doxyclean, but besided handling convertion from doxygen to Apple style documentation, it also hadles the whole documentation creation process, running doxygen and other external tools if needed. The result is a very simple Xcode run script with one simple command line. The process consists of the following steps:
+* If doxygen configuration file doesn't exist, it is created and properly updated.
+* Doxygen utility is invoked to generate the output xml files.
+* Doxygen output xml files are converted to cleaner version.
+* Member links are fixed.
+* Apple style xhtml documentation is created.
+* Documentation set is created based on xhtml.
+* Documentation set is installed to the Xcode documentation window.
 
 The disadvantages:
-* Doesn't write last update time (don't know how to pass this info to the xslt).
+* Doesn't write last update time (don't know how to pass this info to the xslt yet).
 * Requires Leopard.
 
 All the credit for the styled output and idea goes to Matt! He was even kind enough to let me use his css and xslt files that do the hard work behind the scenes.
