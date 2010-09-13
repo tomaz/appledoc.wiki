@@ -1,6 +1,8 @@
 Welcome to the objcdoc wiki!
 
-This utility takes doxygen XML output and converts it to Apple like source code documentation. It was inspired by Matt Ball's doxyclean Pyhton script, but was completely re-written as a Foundation tool. These are the main advantages:
+This utility takes doxygen XML output and converts it to Apple like source code documentation. It was inspired by Matt Ball's doxyclean Pyhton script, but was completely re-written as a Foundation tool.
+
+These are the main advantages:
 * Creates Doxygen configuration file if needed.
 * Runs the doxygen tool.
 * Converts doxygen output to Apple like documentation.
