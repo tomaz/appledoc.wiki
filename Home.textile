@@ -11,8 +11,7 @@ The utility works similar to Matt's doxyclean, but besided handling convertion f
 * Documentation set is created based on xhtml.
 * Documentation set is installed to the Xcode documentation window.
 
-
-The disadvantages:
+p. The disadvantages:
 * Doesn't write last update time (don't know how to pass this info to the xslt yet).
 * Requires Leopard.
 
