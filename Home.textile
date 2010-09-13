@@ -1,1 +1,16 @@
 Welcome to the objcdoc wiki!
+
+This utility takes doxygen XML output and converts it to beautiful Apple like source code documentation. It was inspired by Matt Ball's doxyclean Pyhton script, but was completely re-written as a Foundation tool. These are the main advantages:
+
+- Creates Doxygen configuration file if needed.
+- Runs the doxygen tool.
+- Converts doxygen output to Apple like documentation.
+- Preserves member and inter-file links.
+- Creates and installs fully indexed documentation set.
+- Simple debugging.
+
+The disadvantages:
+- Doesn't write last update time (don't know how to pass this info to the xslt).
+- Requires Leopard.
+
+All the credit for the styled output and idea goes to Matt! He was even kind enough to let me use his css and xslt files that do the hard work behind the scenes.
