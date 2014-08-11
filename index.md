@@ -34,32 +34,32 @@ Global settings use exactly the same arguments as command line, so you don't hav
 An example of the plist file:
 
 ```
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;
-&lt;!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
-	"http://www.apple.com/DTDs/PropertyList-1.0.dtd"&gt;
-&lt;plist version="1.0"&gt;
-&lt;dict&gt;
-	&lt;key>--ignore&lt;/key&gt;
-	&lt;array&gt;
-		&lt;string>ThirdParty&lt;/string&gt;
-		&lt;string>Libraries&lt;/string&gt;
-		&lt;string>Frameworks&lt;/string&gt;
-		&lt;string>Testing&lt;/string&gt;
-	&lt;/array&gt;
-	&lt;key>--project-company&lt;/key&gt;
-	&lt;string>Gentle Bytes&lt;/string&gt;
-	&lt;key>--company-id&lt;/key&gt;
-	&lt;string>com.gentlebytes&lt;/string&gt;
-	&lt;key>--create-docset&lt;/key&gt;
-	&lt;true/&gt;
-	&lt;key>--install-docset&lt;/key&gt;
-	&lt;false/&gt;
-	&lt;key>--verbose&lt;/key&gt;
-	&lt;integer>4&lt;/integer&gt;
-	&lt;key>--logformat&lt;/key&gt;
-	&lt;integer>1&lt;/integer&gt;
-&lt;/dict&gt;
-&lt;/plist&gt;
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
+	"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>--ignore</key>
+	<array>
+		<string>ThirdParty</string>
+		<string>Libraries</string>
+		<string>Frameworks</string>
+		<string>Testing</string>
+	</array>
+	<key>--project-company</key>
+	<string>Gentle Bytes</string>
+	<key>--company-id</key>
+	<string>com.gentlebytes</string>
+	<key>--create-docset</key>
+	<true/>
+	<key>--install-docset</key>
+	<false/>
+	<key>--verbose</key>
+	<integer>4</integer>
+	<key>--logformat</key>
+	<integer>1</integer>
+</dict>
+</plist>
 ```
 
 Most commonly used global settings include `--project-company`, `--company-id`, `--verbose`, `--logformat` and similar. These are all settings that are ussually constant between the projects and would otherwise require repeating command line switches on every run. Of course you can still override them on specific projects if needed!
@@ -84,22 +84,22 @@ Every directory given to appledoc command line, after all the switches, is check
 You can embed input paths directly within project settings file to even further simplify command line. This setting is specific to project settings files and can only be used here (using it in global templates or command line will result in runtime errors!). Here's an example:
 
 ```
-&lt;?xml version="1.0" encoding="UTF-8"?&gt;
-&lt;!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
-	"http://www.apple.com/DTDs/PropertyList-1.0.dtd"&gt;
-&lt;plist version="1.0"&gt;
-&lt;dict&gt;
-	&lt;key>--input&lt;/key&gt;
-	&lt;array&gt;
-		&lt;string>~/External/Path&lt;/string&gt;
-		&lt;string>/usr/local/include&lt;/string&gt;
-		&lt;string>.&lt;/string&gt;
-		&lt;string>../src&lt;/string&gt;
-		&lt;string>./MyFile.h&lt;/string&gt;
-		&lt;string>MyFile.h&lt;/string&gt;
-	&lt;/array&gt;
-&lt;/dict&gt;
-&lt;/plist&gt;
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
+	"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>--input</key>
+	<array>
+		<string>~/External/Path</string>
+		<string>/usr/local/include</string>
+		<string>.</string>
+		<string>../src</string>
+		<string>./MyFile.h</string>
+		<string>MyFile.h</string>
+	</array>
+</dict>
+</plist>
 ```
 
 As you can see, you can use any number of paths here. There are subtle differences of how these paths are handled though:
