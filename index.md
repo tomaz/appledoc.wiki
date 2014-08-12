@@ -55,7 +55,7 @@ An example of the plist file:
 	<key>--install-docset</key>
 	<false/>
 	<key>--verbose</key>
-	<integer>4</integer>
+	<string>4</string>
 	<key>--logformat</key>
 	<integer>1</integer>
 </dict>
