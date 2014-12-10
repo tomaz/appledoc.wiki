@@ -1,4 +1,4 @@
-# Basic commandl ine examples
+# Basic command line examples
 
 ## Minimum command line
 
