@@ -9,7 +9,7 @@ This is the minimum set of parameters appledoc requires in order to be able gene
 --project-company "Gentle Bytes"
 --company-id com.gentlebytes
 --output ~/help
-.
+"${PROJECT_DIR}"
 ```
 
 Parses files from current directory and generates HTML files in the given output path. HTML files are then used to generate documentation set (in given output path) and this is finally moved to shared folder where Xcode searches documentation sets. Xcode is also instructed to reload documentation, so any change is immediately visible. 
@@ -26,7 +26,7 @@ All command line arguments after the last switch are considered as source paths.
 ~/Projects/Common
 ~/Projects/Frameworks/SomeHeader.h
 ~/Projects/Frameworks/AnotherFile.m
-.
+"${PROJECT_DIR}"
 ```
 
 This extends previous example by including all files from ~/Projects/Common directory and it's subdirectories and ~/Projects/Frameworks/SomeHeader.h and ~/Projects/Frameworks/AnotherFile.m files besides the files from current directory.	
@@ -45,7 +45,7 @@ You can instruct appledoc to ignore any number of paths or files using `--ignore
 --output ~/Projects/Help/appledoc
 --ignore Common
 --ignore .m
-.
+"${PROJECT_DIR}"
 ```
 
 Using this command line would effectively ignore all files in ./Common including all subdirectories. Additionally it would ignore all files and directories with extension .m. 
@@ -65,7 +65,7 @@ appledoc should be fully Markdown compatible, but as it needs to scan the commen
 --company-id com.gentlebytes
 --use-single-star
 --output ~/help
-.
+"${PROJECT_DIR}"
 ```
 
 - `--use-single-star`: Controls how single star is handled, defaults to *off*. If the switch is used, single stars are automatically converted to double stars, so Markdown processor can make the text bold. However this may break unordered lists prefixed by star:
@@ -85,7 +85,7 @@ appledoc should be fully Markdown compatible, but as it needs to scan the commen
 You can use project settings file to gather all project specific settings and even further simplify command line. In it's simplest form you could only have:
 
 ```
-appledoc .
+appledoc "${PROJECT_DIR}"
 ```
 
 This command line would check current directory for a file `AppledocSettings.plist`. If found, the file would be read in and all parameters from it used for generating the documentation. Note that, as the path argument was a directory, current dir would also be searched for any source file. Of course you can use any directory instead of current one: `appledoc ~/MyProject`. 
