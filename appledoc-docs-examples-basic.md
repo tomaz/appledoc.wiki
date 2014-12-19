@@ -85,7 +85,7 @@ appledoc should be fully Markdown compatible, but as it needs to scan the commen
 You can use project settings file to gather all project specific settings and even further simplify command line. In it's simplest form you could only have:
 
 ```
-appledoc "${PROJECT_DIR}"
+appledoc .
 ```
 
 This command line would check current directory for a file `AppledocSettings.plist`. If found, the file would be read in and all parameters from it used for generating the documentation. Note that, as the path argument was a directory, current dir would also be searched for any source file. Of course you can use any directory instead of current one: `appledoc ~/MyProject`. 
