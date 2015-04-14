@@ -81,7 +81,7 @@ Every directory given to appledoc command line, after all the switches, is check
 
 ### Source input paths
 
-You can embed input paths directly within project settings file to even further simplify command line. This setting is specific to project settings files and can only be used here (using it in global templates or command line will result in runtime errors!). Here's an example:
+You can embed input paths directly within project settings file to even further simplify command line. This is equivalent to specifying paths on the command line (at the end of the argument list), but the `--input` setting is specific to project settings files and can only be used here (using it in global templates or command line will result in runtime errors!). Here's an example:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
