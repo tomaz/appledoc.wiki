@@ -106,7 +106,7 @@ Next paragraph.
 
 ### Important information blocks
 
-You mark a paragraph as important by prefixing it's first line with `@warning` directive. For example, this is how you can achieve effect Apple uses for these blocks:
+You mark a paragraph as important by prefixing its first line with `@warning` directive. For example, this is how you can achieve effect Apple uses for these blocks:
 
 ```
 @warning *Important:* Sending this message before `readValues:fromFile:`
@@ -153,17 +153,17 @@ Any valid URL address starting with `http://`, `https://`, `ftp://`, `file://` o
 				
 ### Links to classes, categories and protocols
 
-Any word that matches known class, category or protocol name is automatically converted to cross reference link to that object. Assuming complete documentation contains class GBClass, it's extension GBClass(), category NSError(GBError) and protocol GBProtocol, the following text will automatically convert text: 
+Any word that matches known class, category or protocol name is automatically converted to cross reference link to that object. Assuming complete documentation contains class GBClass, its extension GBClass(), category NSError(GBError) and protocol GBProtocol, the following text will automatically convert text: 
 
 ```
-This text contains links to: class GBClass, it's extension GBClass(),
+This text contains links to: class GBClass, its extension GBClass(),
 category NSError(GBError) and protocol GBProtocol.
 ```
 
 into something like:
 
 ```
-This text contains links to: class [GBClass](#), it's extension [GBClass()](#),
+This text contains links to: class [GBClass](#), its extension [GBClass()](#),
 category [NSError(GBError)](#) and protocol [GBProtocol](#).
 ```
 
@@ -245,7 +245,7 @@ For methods and properties you may want to document their parameters, results or
 	
 	**Note:** Methods and properties keep all cross references in generated HTML, regardless of the referenced object. But when `@see` is used within class, category or protocol comment, only cross references to [template documents](template-documents) are preserved and converted to companion guide links (generated in the table below the title). All other cross references - i.e. to other objects or members - are ignored. Oh, and remember, you can use nice descriptions using Markdown syntax, for example: `@see [String Programming Guide](document1)`. 
 
-- Grouping methods: `@name <title>`. All methods and properties declared after `@name` directive will be stored into a group with the given title. These groups are then extracted as tasks in generated HTML. **Important:** `@name` must be specified in it's own separate comment preceding the first group method or property comment for which the task is specified! So this would work:
+- Grouping methods: `@name <title>`. All methods and properties declared after `@name` directive will be stored into a group with the given title. These groups are then extracted as tasks in generated HTML. **Important:** `@name` must be specified in its own separate comment preceding the first group method or property comment for which the task is specified! So this would work:
 
 	```
 	/** @name Section title */
